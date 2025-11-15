@@ -1,0 +1,31 @@
+CONSTRUCTORS:
+Basic_long_rid() - Create zero
+Basic_long_rid("123") - From string  
+Basic_long_rid(456) - From integer
+Basic_long_rid(123456789LL) - From long long
+
+METHODS:
+.toString() - Convert to string
+.digitCount() - Get digit count
+.isZero() - Check if zero
+.absolute() - Get absolute value
+
+ARITHMETIC:
+a + b - Addition
+a - b - Subtraction
+a * b - Multiplication
+a += b - Add and assign
+a -= b - Subtract and assign
+a *= b - Multiply and assign
+
+COMPARISON:
+a == b - Equal
+a != b - Not equal
+a < b - Less than
+a > b - Greater than
+a <= b - Less or equal
+a >= b - Greater or equal
+
+INPUT/OUTPUT:
+cin >> a - Input
+cout << a - Output
